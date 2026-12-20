@@ -1,0 +1,6 @@
+{
+  "name": "A Birthday Surprise for Lamisa",
+  "description": "An interactive 3D animated birthday adventure with adorable cats, a secret gift explosion, birthday parade, song performance, wishes, mini games, candle wish moment, and personal letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
